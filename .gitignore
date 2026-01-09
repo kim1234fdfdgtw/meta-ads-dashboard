@@ -1,0 +1,18 @@
+# Secrets (절대 커밋하지 말 것!)
+.streamlit/secrets.toml
+secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Temp
+*.tmp
+meta_images_temp/
