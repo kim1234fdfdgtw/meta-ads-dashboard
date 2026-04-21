@@ -2,7 +2,7 @@
 
 날짜 선택 → 실시간 조회 → 엑셀 다운로드
 
-## 📸 주요 기능
+## 주요 기능
 
 - **날짜 자유 선택**: 시작일/종료일 직접 선택 또는 빠른 선택 (7일/30일/90일)
 - **실시간 조회**: 버튼 클릭 → Meta API 호출 → 결과 표시
@@ -10,7 +10,7 @@
 - **엑셀 다운로드**: 이미지 포함된 엑셀 파일 생성
 - **필터 옵션**: 광고 상태, 정렬 기준, 표시 개수
 
-## 🚀 배포 방법
+## 배포 방법
 
 ### 방법 1: Streamlit Cloud (무료, 추천)
 
@@ -62,7 +62,7 @@ docker build -t meta-dashboard .
 docker run -p 8080:8501 meta-dashboard
 ```
 
-## 🔑 API 인증
+## API 인증
 
 ### Access Token 발급
 
@@ -77,13 +77,12 @@ docker run -p 8080:8501 meta-dashboard
 - `business_management`: 비즈니스 계정 접근
 
 ### 토큰 보안
-
-⚠️ **Access Token을 코드에 직접 넣지 마세요!**
+ **Access Token을 코드에 직접 넣지 마세요!**
 
 - Streamlit Cloud: Settings → Secrets 사용
 - 로컬: `.streamlit/secrets.toml` 파일 (gitignore)
 
-## 📁 파일 구조
+## 파일 구조
 
 ```
 meta_dashboard/
